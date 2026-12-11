@@ -139,6 +139,7 @@ Contributions are welcome. Please read the [contributing guideline](CONTRIBUTING
 - [SolarHam](https://www.solarham.com) - Real time Space Weather news and solar and geomagnetic activity data from various sources. All in one location for easy navigation. Indispensable for planning solar imaging sessions.
 - [Star Ninja](https://stars.2pm.ninja/?ref=awesome) - Free web map for planning a stargazing outing: light-pollution darkness bands, cloud forecast and moonless hours for any spot, with the distance from a start point.
 - [Telescopius](https://telescopius.com) - Free planning and image hosting for astrophotographers.
+- [Year in the Sky](https://year-in-the-sky.github.io/en/) - Free night-sky calendar with exact local times for meteor showers, eclipses, planets and ISS passes, plus aurora outlook, for Northern Germany (Kiel), Reykjavík and Calgary.
 - [lightpollutionmap.info](https://www.lightpollutionmap.info) - This website uses satellite data to show light pollution related content.
 
 ### Other
