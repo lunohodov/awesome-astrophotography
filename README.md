@@ -119,6 +119,7 @@ Contributions are welcome. Please read the [contributing guideline](CONTRIBUTING
 - [Planetary System Stacker](https://github.com/Rolf-Hempel/PlanetarySystemStacker) - Cross-platform planetary stacker with alignment point tracking and quality-weighted stacking.
 - [Registax](https://www.astronomie.be/registax/) - Planetary image processing with wavelet sharpening and frame stacking.
 - [Siril](https://siril.org) - Registering, stacking, and post-processing, specially tailored for noise reduction and improving the signal-to-noise ratio.
+- [Star Trail Stacker](https://startrailstacker.com) - Browser-based stacking for star trails, nightscapes, deep sky and comets. RAW, FITS and JPEG files are read in the browser tab and are not uploaded.
 - [StarNet++](https://sourceforge.net/projects/starnet/) - A simple program that allows the removal of the stars from astrophotography images.
 
 ### Planetarium
