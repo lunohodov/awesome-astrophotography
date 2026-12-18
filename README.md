@@ -164,6 +164,7 @@ Contributions are welcome. Please read the [contributing guideline](CONTRIBUTING
 ## Reference
 
 - [Astrobin's Heatmap of the Sky](https://app.astrobin.com/i/e4clel) - An inspiring map showing the parts of the sky that the community on Astrobin photographs the most (or least).
+- [BlenderAPI Depth of Field Simulator](https://blenderapi.com/render-glossary/engines/depth-of-field-camera-sensor) - Free browser calculator for hyperfocal distance, depth of field, and circle of confusion across common sensor sizes, with a crop-factor framing overlay. Handy for planning nightscapes with a sharp foreground.
 - [Calibration Frames Cheat-Sheet](https://drive.google.com/file/d/1I1deTi8sCFIn_bwQbYiqqxliVLInsGx6/view) ([cached version](assets/docs/calibration-frames-cheatsheet.pdf))
 - [Canon EOS DSLR models matrix](https://www.astrophotography.app/EOS.php) - A list of Canon EOS models with useful reference information such as sensor and pixel size, quantum efficiency, shutter life, etc.
 - [Digital Camera Database](https://www.digicamdb.com) - A database holding sensor characteristics for a plethora of digital cameras.
