@@ -130,6 +130,7 @@ Contributions are welcome. Please read the [contributing guideline](CONTRIBUTING
 ### Planning
 
 - [12 Deep Sky Objects to Photograph](https://www.nebulaphotos.com/doc/brightLargeDsos.pdf) - A beginner friendly list of objects to photograph with a DSLR camera.
+- [2027 Solar Eclipse Path & Local Times](https://pithandplate.com/2027-eclipse-path/) - Interactive 3D shadow track for 2 August 2027 with NASA JPL DE440s contact times for 392 towns and printable regional maps.
 - [Astronomy Tools](https://astronomy.tools/) - A tools suite with various calculators, field of view simulation, star chart, etc.
 - [Heliora](https://heliora.app/) - Free web planner for Sun, Moon, and eclipse photography, with a 3D sky view against the terrain horizon at your chosen location.
 - [Noise Analysis in Stacked Exposures](https://smallstarspot.com/shiny/StackSNR/) - A web application that assists in finding the optimal sub-exposure time. It takes into account the imaging setup, sky glow, etc.
