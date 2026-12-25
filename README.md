@@ -104,6 +104,7 @@ Contributions are welcome. Please read the [contributing guideline](CONTRIBUTING
 
 ### Guiding
 
+- [Astro Rig Monitor](https://astroimagingtools.com/astro-rig-monitor/) - Free and open source monitor for ASIAIR and N.I.N.A./PHD2 rigs. It shows every rig's guiding on one screen and sends a phone alert only when guiding goes wrong or a rig stops. Read-only: it never changes anything on a rig.
 - [MetaGuide](https://smallstarspot.com/metaguide/) - A free guiding software that uses novel centroid methods to reduce the impact of seeing. It also offers comprehensive collimation support than can be of great help for f/4 and faster Newtonian/SCT systems.
 - [PHD2](https://openphdguiding.org) - Arguably THE guiding software. Free and open source.
 
