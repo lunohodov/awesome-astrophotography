@@ -143,6 +143,7 @@ Contributions are welcome. Please read the [contributing guideline](CONTRIBUTING
 
 ### Other
 
+- [Astro Session Downloader](https://astroimagingtools.com/astro-session-downloader/) - Free and open source app that copies each night's frames off ASIAIRs to your own drive or NAS, sorted by target and night, and checks every copy.
 - [Compare Telescopes](https://lambermont.dyndns.org/astro/code/compare-telescopes.html) - A web-based tool that helps astrophotographers decide between two imaging setups. It quantifies the real light-gathering and sampling trade-offs instead of relying solely on aperture or f-ratio.
 - [FocusMax](https://ccdware.com/focusmax_overview/) - Accurate, automated and repeatable focusing.
 - [Modulation Transfer Function and Image Sampling Analyzer](https://www.rc-astro.com/mtf-analyzer/) - This online tool provides insight into the capabilities of a given imaging system. It computes key values such as plate scale, stellar full-width at half-maximum (FWHM), diffraction limit and presents a graph of the system's modulation transfer function (MTF). Very useful for evaluating the performance of a telescope and camera combination.
